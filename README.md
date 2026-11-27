@@ -76,7 +76,7 @@ bash setup.sh
 证据日志在 `evidence/`：`pytest-20261127.log`、`mutation-20261127.log`、
 `selftest-setup-sh-20261127.log`。
 
-全新克隆验证：待推送后补记。
+全新克隆验证：HEAD 35803a43 上全新克隆、bash setup.sh 实测 SELFTEST: PASS（48 passed、MUTATION CHECK: PASS、MANIFEST 全 OK）。
 
 ## 对接点（生产集成时）
 
