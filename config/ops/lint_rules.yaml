@@ -1,0 +1,20 @@
+# 分渠道字数上限（单位：字；tags 为个数）。改这里无需改代码。
+channels:
+  wechat_mp:
+    title: 64
+    summary: 120
+  xiaohongshu:
+    title: 20
+    body: 1000
+    tags: 10
+  community:
+    text: 300
+  subscription:
+    per_field_max: 20
+# 其它上限。
+limits:
+  emoji_max: 8
+# 例外。
+exceptions:
+  allowed_placeholders:
+    - signup_link

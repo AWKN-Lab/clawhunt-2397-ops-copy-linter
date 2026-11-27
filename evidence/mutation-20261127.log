@@ -1,0 +1,7 @@
+A phase (original): exit=0
+48 passed in 0.07s
+B phase M1-length-check-always-pass: exit=1 (3 failed, 1 passed in 0.05s)
+B phase M2-placeholder-exception-allows-all: exit=1 (1 failed, 3 passed in 0.05s)
+C phase: original files SHA256 unchanged
+C phase (original again): exit=0
+MUTATION CHECK: PASS
